@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Demi Robot</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">🤖 Welecoom Boot</h1>
+
+    <div class="circle">
+      <button class="btn" id="mapBtn">🌍 الخريطة</button>
+      <button class="btn" onclick="document.getElementById('videoInput').click()">🎥 الفيديوهات</button>
+      <button class="btn" id="callBtn">📞 Call Demi</button>
+    </div>
+
+    <div class="mic-area">
+      <button class="mic-btn" onclick="startListening()">🎤 تكلّم</button>
+      <div class="voice-circle" id="voiceCircle"></div>
+      <p id="resultText">اضغط على المايك وتكلم...</p>
+    </div>
+
+    <input type="file" id="videoInput" accept="video/*" style="display:none" />
+    <video id="videoPlayer" controls style="display:none; margin-top: 20px; width: 80%; max-width: 600px;"></video>
+
+    <audio id="audioPlayer"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>                       
